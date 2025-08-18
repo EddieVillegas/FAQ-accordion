@@ -11,12 +11,9 @@ details summary{
 
 body {
     height: 100vh;
-    /* background-position: center center; */
-    padding: 24px;
     display: flex;
+    padding: 24px;
     align-items: center;
     justify-content: center;
-    background-size: auto;
-    background-repeat: no-repeat;
     background-image: linear-gradient(to bottom, transparent 30%, #F8EEFF 30%, #F8EEFF 100%), url("../assets/images/background-pattern-desktop.svg");
 }
